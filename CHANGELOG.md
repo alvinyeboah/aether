@@ -1,5 +1,13 @@
 # Developer preview notes
 
+## 0.8.8 — 1 December 2026
+
+Mini Aether is now **Aetherite**, with a themed glass toolbar, a new diamond mark, and a clearer Keep Tab action.
+
+Regular tabs and Aetherite now honor attachment downloads even when WebKit can play the file inline. Videos served for inline playback still play as usual.
+
+Notarized Universal app for Apple Silicon and Intel.
+
 ## 0.8.7 — 28 November 2026
 
 Aether 0.8.7 opens pasted local HTML URLs from the address bar, new-tab search field, and command palette. Invalid local addresses stay on the device. Finder and File → Open File remain available.
