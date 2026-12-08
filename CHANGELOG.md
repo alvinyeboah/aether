@@ -1,5 +1,13 @@
 # Developer preview notes
 
+## 0.8.9 — 8 December 2026
+
+Aether 0.8.9 introduces Space Scenes. Use the command palette to save a space, preview a scene, and open a fresh copy with its tabs, groups, split layout, and selected tab.
+
+Closing a tab now explicitly stops playback and device capture and unloads the document. The capture dashboard adds Stop All Capture, sidebar tabs show active capture, and Site Controls can disable automatic Picture in Picture for a site.
+
+Universal app for Apple Silicon and Intel.
+
 ## 0.8.8 — 1 December 2026
 
 Mini Aether is now **Aetherite**, with a themed glass toolbar, a new diamond mark, and a clearer Keep Tab action.
